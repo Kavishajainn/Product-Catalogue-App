@@ -1,11 +1,12 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    id("com.google.gms.google-services")
 }
 
 android {
     namespace = "com.example.productcatelouge"
-    compileSdk = 36
+    compileSdk = 36 // Latest SDK
 
     defaultConfig {
         applicationId = "com.example.productcatelouge"
@@ -36,12 +37,22 @@ android {
 }
 
 dependencies {
-
+    // AndroidX & Material UI
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+
+    // Firebase Setup (BoM use karne ka sahi tarika)
+    // 1. Pehle BoM import karein
+    implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
+
+    // 2. Ab bina version ke libraries add karein
+    implementation("com.google.firebase:firebase-auth-ktx")
+    implementation("com.google.firebase:firebase-analytics-ktx")
+
+    // Testing
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

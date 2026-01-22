@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814881315488",
+    "project_id": "product-catelouge-app",
+    "storage_bucket": "product-catelouge-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814881315488:android:2cc939d6fb544d533687c5",
+        "android_client_info": {
+          "package_name": "com.example.productcatelouge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLGxpMuKJ6FLCq6XrGaoZgZkw3sPebTYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
